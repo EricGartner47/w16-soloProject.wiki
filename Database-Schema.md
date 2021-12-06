@@ -29,7 +29,7 @@ Reviews
 | ------------- | ------------- | ------------------------- |
 | id            | integer       | not null, PK              |
 | userId        | integer       | not null, FK              |
-| heroId        | integer       | not null. FK              |
+| heroId        | integer       | not null, FK              |
 | rating        | integer       | not null                  |
 | answer        | text          | not null                  |
 | created_at    | datetime      | not null                  |
