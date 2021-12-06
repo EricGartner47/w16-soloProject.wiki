@@ -4,7 +4,7 @@
 * user should be able to edit information
 * user should be to login, log out
 ## 2. Hosting on Heroku
-## 3. Heroes Page: 
+## 3. Heros Page: 
 * user should be able to create a hero page
 * user should be able to view a hero page
 * user should be able to edit a hero page
