@@ -4,11 +4,11 @@
 * user should be able to edit information
 * user should be to login, log out
 ## 2. Hosting on Heroku
-## 3. Business Page: 
-* user should be able to create a business page
-* user should be able to view a business page
-* user should be able to edit a business page
-* user should be able to delete a business page
+## 3. Heroes Page: 
+* user should be able to create a hero page
+* user should be able to view a hero page
+* user should be able to edit a hero page
+* user should be able to delete a hero page
 ## 4. Search: 
 * user should be able to post a search
 * user should be able to view a filtered list of heroes based on their search
