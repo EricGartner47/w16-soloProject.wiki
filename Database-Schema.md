@@ -18,7 +18,7 @@ Heroes
 | address       | string        | not null                  |
 | city          | string        | not null                  |
 | state         | string        | not null                  |
-| zipCode       | string        | not null                  |
+| zipCode       | integer       | not null                  |
 | powers        | string        | not null                  |
 | created_at    | datetime      | not null                  |
 | updated_at    | datetime      | not null                  |
