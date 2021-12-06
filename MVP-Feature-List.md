@@ -9,10 +9,15 @@
 * user should be able to view a hero page
 * user should be able to edit a hero page
 * user should be able to delete a hero page
-## 4. Search: 
+## 4. Reviews:
+* user should be able to create a review on a hero page
+* user should be able to view a review on a hero page
+* user should be able to edit a review
+* user should be able to delete a review
+## 5. Search: 
 * user should be able to post a search
 * user should be able to view a filtered list of heroes based on their search
-## 5. Production README:
+## 6. Production README:
 * brief explanation of what the site is and does
 * how to start development environment
 * tech used
@@ -21,7 +26,6 @@
 * discussion of features 
 * discussion of challenges 
 * code snippets to highlight the best code
-## 6. Bonus Features
-* Review/Rating system
+## 7. Bonus Features
 * Rating user profile
 * Mark reviews funny, cool, useful
