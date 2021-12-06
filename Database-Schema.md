@@ -12,7 +12,7 @@ Users
 | created_at    | datetime      | not null                  |
 | updated_at    | datetime      | not null                  |
 
-Heroes
+Heros
 | Column name   | Data Type     | Details                   |
 | ------------- | ------------- | ------------------------- |
 | id            | integer       | not null, PK              |
@@ -39,4 +39,4 @@ Reviews
 | created_at    | datetime      | not null                  |
 | updated_at    | datetime      | not null                  |
 * `userId` references `users` table
-* `vigilanteId` references `heroes` table
+* `vigilanteId` references `heros` table
