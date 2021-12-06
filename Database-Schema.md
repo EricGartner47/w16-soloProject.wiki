@@ -1,3 +1,4 @@
+![Table Diagram](https://github.com/EricGartner47/w16-soloProject/blob/main/frontend/heroDB.png)
 
 [db.io](https://dbdiagram.io/d/61ae235d8c901501c0e2e51e)
 
