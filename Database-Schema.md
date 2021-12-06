@@ -29,10 +29,10 @@ Reviews
 | ------------- | ------------- | ------------------------- |
 | id            | integer       | not null, PK              |
 | userId        | integer       | not null, FK              |
-| heroId        | integer       | not null, FK              |
+| vigilanteId   | integer       | not null, FK              |
 | rating        | integer       | not null                  |
 | answer        | text          | not null                  |
 | created_at    | datetime      | not null                  |
 | updated_at    | datetime      | not null                  |
 * `userId` references `users` table
-* `heroId` references `heroes` table
+* `vigilanteId` references `heroes` table
