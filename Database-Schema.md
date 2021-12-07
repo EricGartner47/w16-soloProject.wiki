@@ -19,10 +19,7 @@ Heros
 | heroId        | integer       | not null, FK              |
 | title         | string        | not null                  |
 | description   | text          | not null                  |
-| address       | string        | not null                  |
 | city          | string        | not null                  |
-| state         | string        | not null                  |
-| zipCode       | integer       | not null                  |
 | powers        | string        | not null                  |
 | created_at    | datetime      | not null                  |
 | updated_at    | datetime      | not null                  |
